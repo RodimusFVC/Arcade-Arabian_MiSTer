@@ -13,6 +13,7 @@ import mra_lib
 
 class Core(mra_lib.Core):
     RBF = "Arabian"
+    BUTTONS_BY_MACHINE = {"arabian": {1: "Kick"}}   # MAME leaves BUTTON1 unnamed; the game's button kicks
     DRIVERS = ["arabian.cpp"]
     MACRO_HEADERS = []
     CLK_HZ, FRAME_HZ = 12_000_000, 6_000_000 / (384 * 260)   # CLK_12M (hiscore clock); 6 MHz pixel, 384 x 260
